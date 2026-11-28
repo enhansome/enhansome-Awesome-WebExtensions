@@ -221,11 +221,11 @@
             "id": 306484159,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:59:47Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-28T14:31:51Z",
+            "open_issues": 6,
             "owner": "extension-js",
             "repo": "extension.js",
-            "stars": 5225,
+            "stars": 5227,
             "topics": [
               "browser-extension",
               "build-tool",
@@ -264,7 +264,7 @@
             "language": "JavaScript",
             "license": "MPL-2.0",
             "last_commit": "2026-11-27T12:58:01Z",
-            "open_issues": 218,
+            "open_issues": 219,
             "owner": "mozilla",
             "repo": "web-ext",
             "stars": 3152,
@@ -665,11 +665,11 @@
             "id": 658389713,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T12:39:13Z",
-            "open_issues": 197,
+            "last_commit": "2026-11-28T09:34:47Z",
+            "open_issues": 195,
             "owner": "wxt-dev",
             "repo": "wxt",
-            "stars": 10789,
+            "stars": 10795,
             "topics": [
               "build-tool",
               "chrome-extensions",
@@ -781,7 +781,7 @@
             "open_issues": 30,
             "owner": "mdn",
             "repo": "webextensions-examples",
-            "stars": 4481,
+            "stars": 4482,
             "topics": [
               "browser",
               "mdn",
@@ -853,7 +853,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:07:43.592Z",
+    "last_updated": "2026-11-28T16:48:53.241Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for WebExtensions development.",
