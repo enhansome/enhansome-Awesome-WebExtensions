@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "mozilla",
             "repo": "webextension-polyfill",
-            "stars": 3069,
+            "stars": 3070,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.919Z"
@@ -149,7 +149,7 @@
             "open_issues": 4,
             "owner": "fregante",
             "repo": "webext-dynamic-content-scripts",
-            "stars": 91,
+            "stars": 92,
             "topics": [
               "webext"
             ]
@@ -221,7 +221,7 @@
             "id": 306484159,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:03:46Z",
+            "last_commit": "2026-11-30T19:28:58Z",
             "open_issues": 5,
             "owner": "extension-js",
             "repo": "extension.js",
@@ -263,11 +263,11 @@
             "id": 50859563,
             "language": "JavaScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-27T12:58:01Z",
+            "last_commit": "2026-11-30T16:14:20Z",
             "open_issues": 219,
             "owner": "mozilla",
             "repo": "web-ext",
-            "stars": 3152,
+            "stars": 3153,
             "topics": [
               "add-ons",
               "browser-extension",
@@ -336,7 +336,7 @@
             "open_issues": 90,
             "owner": "rubenspgcavalcante",
             "repo": "webpack-extension-reloader",
-            "stars": 496,
+            "stars": 497,
             "topics": [
               "browser-extension",
               "extensions",
@@ -405,7 +405,7 @@
             "open_issues": 4,
             "owner": "awesome-webextension",
             "repo": "webpack-target-webextension",
-            "stars": 48,
+            "stars": 49,
             "topics": [
               "webextension"
             ]
@@ -548,7 +548,7 @@
             "id": 42436885,
             "language": "JavaScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-27T13:09:20Z",
+            "last_commit": "2026-11-30T15:07:13Z",
             "open_issues": 64,
             "owner": "mozilla",
             "repo": "addons-linter",
@@ -665,11 +665,11 @@
             "id": 658389713,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T15:08:04Z",
-            "open_issues": 192,
+            "last_commit": "2026-11-30T17:43:13Z",
+            "open_issues": 188,
             "owner": "wxt-dev",
             "repo": "wxt",
-            "stars": 10803,
+            "stars": 10813,
             "topics": [
               "build-tool",
               "chrome-extensions",
@@ -807,7 +807,7 @@
             "open_issues": 6,
             "owner": "npmhub",
             "repo": "npmhub",
-            "stars": 836,
+            "stars": 837,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -853,7 +853,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:54:18.846Z",
+    "last_updated": "2026-11-30T21:19:05.067Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for WebExtensions development.",
@@ -865,7 +865,7 @@
       "open_issues": 1,
       "owner": "fregante",
       "repo": "Awesome-WebExtensions",
-      "stars": 1523,
+      "stars": 1524,
       "topics": [
         "awesome",
         "awesome-list",
