@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "mozilla",
             "repo": "webextension-polyfill",
-            "stars": 3070,
+            "stars": 3071,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.919Z"
@@ -40,7 +40,7 @@
             "open_issues": 12,
             "owner": "Glench",
             "repo": "ExtPay",
-            "stars": 792,
+            "stars": 791,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -221,11 +221,11 @@
             "id": 306484159,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:28:58Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-03T10:08:59Z",
+            "open_issues": 9,
             "owner": "extension-js",
             "repo": "extension.js",
-            "stars": 5228,
+            "stars": 5230,
             "topics": [
               "browser-extension",
               "build-tool",
@@ -267,7 +267,7 @@
             "open_issues": 220,
             "owner": "mozilla",
             "repo": "web-ext",
-            "stars": 3153,
+            "stars": 3152,
             "topics": [
               "add-ons",
               "browser-extension",
@@ -315,7 +315,7 @@
             "open_issues": 0,
             "owner": "fregante",
             "repo": "chrome-webstore-upload-cli",
-            "stars": 514,
+            "stars": 513,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.919Z"
@@ -548,7 +548,7 @@
             "id": 42436885,
             "language": "JavaScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-12-01T13:50:01Z",
+            "last_commit": "2026-12-02T11:35:52Z",
             "open_issues": 64,
             "owner": "mozilla",
             "repo": "addons-linter",
@@ -665,11 +665,11 @@
             "id": 658389713,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T05:04:58Z",
+            "last_commit": "2026-12-03T04:59:56Z",
             "open_issues": 187,
             "owner": "wxt-dev",
             "repo": "wxt",
-            "stars": 10820,
+            "stars": 10825,
             "topics": [
               "build-tool",
               "chrome-extensions",
@@ -853,7 +853,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:42:31.411Z",
+    "last_updated": "2026-12-03T10:09:32.143Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for WebExtensions development.",
